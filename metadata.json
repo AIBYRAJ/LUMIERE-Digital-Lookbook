@@ -1,0 +1,6 @@
+{
+  "name": "LUMIERE Digital Lookbook",
+  "description": "A luxury minimalist monochrome digital fashion lookbook and editorial boutique featuring curated seasonal collections, asymmetric product showcases, interactive filtering, wishlist curation, and a shopping bag experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
